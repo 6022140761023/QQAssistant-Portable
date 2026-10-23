@@ -1,0 +1,9 @@
+# Never publish live authorization, conversations or recovery files.
+data/
+backups/
+*.dpapi
+*.sqlite3*
+*.log
+*.bundle
+*.bak*
+__pycache__/
